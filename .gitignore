@@ -1,0 +1,13 @@
+# Arduino IDE temporary files
+*.bak
+*.tmp
+*.swp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Build/output directories
+build/
+out/
